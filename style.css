@@ -3,16 +3,47 @@ header{
     justify-content: space-between;
     align-items: center;
     padding: 20px;
+    border-bottom: 1px solid #E8E5DC ;
 }
 
 h1{
     color: #A3322A;
+    font-family: Georgia, serif;
+    font-size: 28px;
 }
 nav{
     display: flex;
     gap: 30px;
+    font-size: 18px;
 }
 nav a{
     color: #243D31;
     text-decoration: none;
+}
+main{
+    width: 90vw;
+    margin-left: 20px;
+}
+h2{
+    font-family: georgia, serif;
+    font-size: 56px;
+    color: #243D31;
+    margin-left: 10px;
+    
+
+}
+p{
+    color:#243D31 ;
+    font-size: 18px;
+}
+p.undertiteln{
+    color: #A3322A;
+    font-size:12px ;
+}
+
+    
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #FAF6F0;
 }
