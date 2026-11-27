@@ -1,0 +1,18 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+h1{
+    color: #A3322A;
+}
+nav{
+    display: flex;
+    gap: 30px;
+}
+nav a{
+    color: #243D31;
+    text-decoration: none;
+}
