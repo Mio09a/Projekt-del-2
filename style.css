@@ -107,3 +107,15 @@ article h3{
     font-size: 18px;
 }
 
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #E8E5DC;
+    margin-top: 40px;
+    padding: 20px;
+}
+footer p{
+    font-size: 14px;
+    color: #7b7f74;
+}
