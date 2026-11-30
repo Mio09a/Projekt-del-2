@@ -81,3 +81,29 @@ article h3{
     border-bottom: 1px solid #E8E5DC;
 }
 
+.tillagning{
+    background-color: #244c39;
+    border-radius: 15px;
+    padding: 30px;
+    margin-top: 30px;
+}
+.tillagning h3{
+    font-family: Georgia, serif;
+    color: white;
+    font-size: 32px;
+}
+.steg{
+    display: grid;
+    grid-template-columns: 32% 32% 32%;
+    column-gap: 2%;
+    row-gap: 20px;
+}
+.steg h4{
+    color: white;
+    font-size: 20px;
+}
+.steg p{
+    color: white;
+    font-size: 18px;
+}
+
