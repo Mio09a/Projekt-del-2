@@ -119,3 +119,8 @@ footer p{
     font-size: 14px;
     color: #7b7f74;
 }
+
+footer a{
+text-decoration: none;
+color: #7b7f74;
+}
